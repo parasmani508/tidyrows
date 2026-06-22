@@ -1,0 +1,51 @@
+=========================================================
+  SPREADSHEET CLEANER SERVICE  —  START HERE
+=========================================================
+
+WHAT THIS IS
+  A ready-to-run website that cleans messy CSV files and
+  returns a clean file + a report. You can sell this.
+
+-----------------------------------------------------
+HOW TO RUN IT (pick your system)
+-----------------------------------------------------
+
+WINDOWS:
+  1. Make sure Python is installed (python.org -> download -> install,
+     tick "Add Python to PATH" during install).
+  2. Double-click  run.bat
+  3. Wait until it says "Server starting".
+  4. Open your browser:  http://localhost:8000
+
+MAC / LINUX:
+  1. Make sure Python 3 is installed.
+  2. Open Terminal in this folder.
+  3. Run:  bash run.sh
+  4. Open your browser:  http://localhost:8000
+
+-----------------------------------------------------
+TRY IT
+-----------------------------------------------------
+  On the page, upload  sample_messy_customers.csv
+  (included in this folder). Download the cleaned file + report.
+
+-----------------------------------------------------
+WHAT'S IN THIS FOLDER
+-----------------------------------------------------
+  app.py            -> the web server
+  cleaner.py        -> the cleaning engine (the brain)
+  index.html        -> the web page customers see
+  requirements.txt  -> the libraries it needs
+  run.bat / run.sh  -> one-click start
+  Procfile          -> for deploying online (Render/Railway)
+  README.md         -> full guide: run, deploy, add payments, sell
+  sample_messy_customers.csv -> test data
+
+-----------------------------------------------------
+NEXT STEPS (in README.md)
+-----------------------------------------------------
+  1. Run it locally (above).
+  2. Add a Stripe/Gumroad buy link to index.html.
+  3. Deploy online for free (Render/Railway) - section 4 of README.
+  4. List on Fiverr/Upwork and start selling.
+=========================================================

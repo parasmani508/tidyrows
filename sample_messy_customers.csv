@@ -1,0 +1,13 @@
+Name,Email,Phone,Signup Date,State,Amount Spent
+ john SMITH ,JOHN.smith@email.com,(555) 123-4567,2024-01-05,ca,1200
+Mary  Jones,mary.jones@email.com ,555.234.5678,01/12/2024,California,890
+john smith,john.smith@email.com,5551234567,2024-01-05,CA,1200
+Bob O'Brien,bob@email,555-345-6789,2024/02/01,TX,
+priya patel,PRIYA@EMAIL.COM,(555)456 7890,Feb 3 2024,texas,2300
+Mary Jones,mary.jones@email.com,555-234-5678,2024-01-12,CA,890
+,unknown,,,NY,450
+Carlos  Reyes,carlos@email.com,15554567891,2024-03-10,New York,N/A
+PRIYA PATEL,priya@email.com,555 456 7890,2024-02-03,TX,2300
+sara lee,sara.lee@email.com,555-567-8901,3/15/2024,fl,1750
+Bob O'Brien ,bob@email.com,(555) 345-6789,2024-02-01,Texas,640
+sara lee,sara.lee@email.com,5555678901,2024-03-15,FL,1750
