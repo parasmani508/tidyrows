@@ -1,9 +1,4 @@
-"""
-cleaner.py - The cleaning ENGINE (Layer 1).
-
-Pure-Python, no paid APIs. Importable so the web app can call it.
-Main entry point:  clean_csv_bytes(raw_bytes) -> CleanResult
-"""
+"""cleaner.py - The cleaning ENGINE. Pure-Python, no paid APIs."""
 
 import re
 import io
@@ -46,8 +41,6 @@ class CleanResult:
 
 
 def _title_word(word: str) -> str:
-    # Capitalize first letter and any letter after an apostrophe or hyphen
-    # so "o'brien" -> "O'Brien" and "mary-jane" -> "Mary-Jane".
     return re.sub(r"(^|['\-])([a-z])", lambda m: m.group(1) + m.group(2).upper(), word.lower())
 
 
@@ -80,8 +73,7 @@ def clean_date(value: str) -> str:
     v = (value or "").strip()
     if v.lower() in MISSING_TOKENS:
         return ""
-    for f in ("%Y-%m-%d", "%m/%d/%Y", "%Y/%m/%d", "%b %d %Y", "%B %d %Y",
-              "%m-%d-%Y", "%d/%m/%Y"):
+    for f in ("%Y-%m-%d", "%m/%d/%Y", "%Y/%m/%d", "%b %d %Y", "%B %d %Y", "%m-%d-%Y", "%d/%m/%Y"):
         try:
             return datetime.strptime(v, f).strftime("%Y-%m-%d")
         except ValueError:
@@ -113,7 +105,6 @@ def _col_of(headers, keyword):
 
 
 def clean_csv_bytes(raw: bytes) -> CleanResult:
-    """Clean a CSV given as raw bytes. Returns a CleanResult."""
     text = raw.decode("utf-8-sig", errors="replace")
     rows = list(csv.DictReader(io.StringIO(text)))
     if not rows:
@@ -171,7 +162,6 @@ def clean_csv_bytes(raw: bytes) -> CleanResult:
                 stats["missing_normalized"] += 1
         cleaned.append(new)
 
-    # De-duplicate: by email if available, else name+phone
     email_col = _col_of(headers, "email")
     name_col = _col_of(headers, "name")
     phone_col = _col_of(headers, "phone")
@@ -210,4 +200,8 @@ def _build_report(stats: Dict[str, int], rows_out: int) -> str:
     L.append("")
     L.append("FLAGGED FOR YOUR REVIEW")
     L.append("-" * 52)
-    L.append(f"  Inva
+    L.append(f"  Invalid emails dropped    : {stats['emails_invalid']}")
+    L.append(f"  Phones we couldn't parse  : {stats['phones_unparseable']}")
+    L.append(f"  Dates we couldn't parse   : {stats['dates_unparseable']}")
+    L.append("")
+    return "\n".join(L)
