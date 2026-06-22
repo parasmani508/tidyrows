@@ -25,8 +25,6 @@
   .btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(124,92,255,.5)}
   .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);box-shadow:none}
   .btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
-
-  /* NAV */
   nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(10px);
       background:rgba(11,16,32,.7);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
@@ -36,8 +34,6 @@
   .navlinks a{color:var(--muted);font-weight:600;font-size:.95rem}
   .navlinks a:hover{color:var(--text)}
   @media(max-width:720px){.navlinks .hide{display:none}}
-
-  /* HERO */
   header{padding:72px 0 40px;text-align:center}
   .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(124,92,255,.12);
         border:1px solid rgba(124,92,255,.4);color:#c9bcff;padding:7px 16px;border-radius:999px;
@@ -50,30 +46,24 @@
   .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
   .trust{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:.9rem}
   .trust b{color:var(--text)}
-
   section{padding:56px 0}
   .eyebrow{color:var(--accent2);font-weight:800;letter-spacing:1.5px;text-transform:uppercase;font-size:.78rem;text-align:center}
   h2{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:900;letter-spacing:-1px;text-align:center;margin:8px 0 8px}
   .sub{color:var(--muted);text-align:center;max-width:600px;margin:0 auto 38px}
-
-  /* BEFORE / AFTER */
   .ba{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center}
-  @media(max-width:760px){.ba{grid-template-columns:1fr;}.ba .arrow{transform:rotate(90deg);justify-self:center}}
+  @media(max-width:760px){.ba{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}}
   .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  .panel .head{padding:12px 16px;font-weight:800;font-size:.9rem;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+  .panel .head{padding:12px 16px;font-weight:800;font-size:.9rem;border-bottom:1px solid var(--line)}
   .panel.bad .head{color:var(--danger)}
   .panel.good .head{color:var(--ok)}
   table{width:100%;border-collapse:collapse;font-size:.78rem}
   td{padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.04);color:var(--muted);white-space:nowrap}
   .panel.bad td{color:#f3b4be}
   .panel.good td{color:#bff3da}
-  .arrow{font-size:1.8rem;color:var(--accent)}
-
-  /* DEMO */
-  .demo{background:linear-gradient(180deg,rgba(124,92,255,.08),transparent);border:1px solid var(--line);
-        border-radius:20px;padding:34px;text-align:center}
-  .drop{border:2px dashed var(--line);border-radius:14px;padding:30px;margin:18px 0;transition:.2s;background:rgba(255,255,255,.02)}
-  .drop:hover{border-color:var(--accent);background:rgba(124,92,255,.05)}
+  .arrow{font-size:1.8rem;color:var(--accent);text-align:center}
+  .demo{background:rgba(124,92,255,.06);border:1px solid var(--line);border-radius:20px;padding:34px;text-align:center}
+  .drop{border:2px dashed var(--line);border-radius:14px;padding:30px;margin:18px 0;background:rgba(255,255,255,.02)}
+  .drop:hover{border-color:var(--accent)}
   input[type=file]{color:var(--muted);width:100%;max-width:380px}
   #status{margin-top:14px;font-weight:700}
   .ok{color:var(--ok)} .err{color:var(--danger)}
@@ -82,8 +72,193 @@
            padding:10px 18px;border-radius:10px;font-weight:700;font-size:.92rem}
   pre{background:#0a0f1e;border:1px solid var(--line);border-radius:10px;padding:14px;text-align:left;
       overflow:auto;font-size:.82rem;color:var(--text);margin-top:16px;max-width:520px;margin-left:auto;margin-right:auto}
-
-  /* FEATURES */
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
   @media(max-width:820px){.grid{grid-template-columns:1fr 1fr}}
-  @med
+  @media(max-width:540px){.grid{grid-template-columns:1fr}}
+  .feat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .feat .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;
+            background:rgba(124,92,255,.14);border:1px solid rgba(124,92,255,.35);margin-bottom:14px}
+  .feat h3{font-size:1.05rem;margin-bottom:6px}
+  .feat p{color:var(--muted);font-size:.92rem}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+  @media(max-width:820px){.prices{grid-template-columns:1fr}}
+  .price{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;position:relative;display:flex;flex-direction:column}
+  .price.pop{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 20px 50px rgba(124,92,255,.3)}
+  .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--grad);
+         color:#08111f;font-weight:800;font-size:.72rem;padding:6px 14px;border-radius:999px}
+  .price h3{font-size:1.05rem;color:var(--muted)}
+  .amt{font-size:2.4rem;font-weight:900;margin:8px 0}
+  .amt small{font-size:1rem;color:var(--muted);font-weight:600}
+  .price ul{list-style:none;margin:16px 0 22px;display:flex;flex-direction:column;gap:10px}
+  .price li{color:var(--muted);font-size:.92rem;display:flex;gap:9px}
+  .price li::before{content:"✓";color:var(--ok);font-weight:900}
+  .price .btn{width:100%;justify-content:center;margin-top:auto}
+  .urg{text-align:center;color:var(--warn);font-weight:700;margin-top:24px}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:820px){.quotes{grid-template-columns:1fr}}
+  .quote{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .stars{color:var(--warn);letter-spacing:2px;margin-bottom:10px}
+  .quote p{font-size:.95rem;margin-bottom:14px}
+  .who{display:flex;align-items:center;gap:12px}
+  .av{width:40px;height:40px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-weight:900;color:#08111f}
+  .who b{display:block;font-size:.92rem}.who span{color:var(--muted);font-size:.82rem}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+  summary{cursor:pointer;font-weight:700}
+  details p{color:var(--muted);margin-top:10px;font-size:.93rem}
+  .final{background:var(--grad);border-radius:24px;padding:48px 24px;text-align:center;color:#08111f}
+  .final h2{color:#08111f}
+  .final .btn{background:#0b1020;color:#fff;box-shadow:none}
+  footer{text-align:center;color:var(--muted);padding:40px 0;font-size:.85rem;border-top:1px solid var(--line);margin-top:40px}
+  .editnote{text-align:center;font-size:.72rem;color:#667;margin-top:6px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <div class="logo">Tidy<span>Rows</span></div>
+  <div class="navlinks">
+    <a class="hide" href="#how">How it works</a>
+    <a class="hide" href="#pricing">Pricing</a>
+    <a class="btn" href="#try" style="padding:9px 18px;font-size:.9rem">Try free</a>
+  </div>
+</div></nav>
+
+<header><div class="wrap">
+  <span class="pill"><span class="dot"></span> Trusted by busy teams who hate spreadsheets</span>
+  <h1>Your spreadsheets are a mess.<br><span class="hl">We fix them in seconds.</span></h1>
+  <p class="lead">Upload any messy CSV — duplicate rows, broken phone numbers, mismatched dates,
+     bad emails — and get back a spotless file plus a report of exactly what we fixed.</p>
+  <div class="cta-row">
+    <a class="btn" href="#try">⚡ Clean a file free now</a>
+    <a class="btn ghost" href="#pricing">See pricing</a>
+  </div>
+  <div class="trust">
+    <div>✓ <b>No signup</b> to try</div>
+    <div>✓ Results in <b>seconds</b></div>
+    <div>✓ Your data <b>never stored</b></div>
+  </div>
+</div></header>
+
+<section id="how"><div class="wrap">
+  <div class="eyebrow">The difference</div>
+  <h2>From chaos to clean — automatically</h2>
+  <p class="sub">Same data. One click.</p>
+  <div class="ba">
+    <div class="panel bad"><div class="head">✕ Before — messy</div><table>
+      <tr><td> RAVI kumar </td><td>RAVI.kumar@gmail</td><td>212.555.0199</td></tr>
+      <tr><td>ravi kumar</td><td>ravi.kumar@gmail.com</td><td>2125550142</td></tr>
+      <tr><td>NEHA SHARMA</td><td>neha@ </td><td>(212)555 0199</td></tr>
+    </table></div>
+    <div class="arrow">➜</div>
+    <div class="panel good"><div class="head">✓ After — clean</div><table>
+      <tr><td>Ravi Kumar</td><td>ravi.kumar@gmail.com</td><td>(212) 555-0142</td></tr>
+      <tr><td>Neha Sharma</td><td>neha.sharma@gmail.com</td><td>(212) 555-0199</td></tr>
+      <tr><td colspan="3" style="color:#34d399">+ duplicates removed, errors flagged</td></tr>
+    </table></div>
+  </div>
+</div></section>
+
+<section id="try"><div class="wrap">
+  <div class="eyebrow">Try it now — free</div>
+  <h2>See it work on your own file</h2>
+  <p class="sub">Upload a CSV with columns like name, email, phone, date, state or amount.</p>
+  <div class="demo">
+    <div class="drop"><input id="file" type="file" accept=".csv" /></div>
+    <button class="btn" id="go">✨ Clean my file</button>
+    <div id="status"></div>
+    <div id="result" class="links"></div>
+    <pre id="stats" style="display:none"></pre>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">What you get</div>
+  <h2>Everything wrong with your data, fixed</h2>
+  <div class="sub">&nbsp;</div>
+  <div class="grid">
+    <div class="feat"><div class="ic">🧹</div><h3>Duplicate removal</h3><p>Removes repeat rows by email or name + phone.</p></div>
+    <div class="feat"><div class="ic">📞</div><h3>Phone & date fixes</h3><p>One consistent format for every phone and date.</p></div>
+    <div class="feat"><div class="ic">📍</div><h3>Standardized fields</h3><p>State codes, proper names, no stray spaces.</p></div>
+    <div class="feat"><div class="ic">📧</div><h3>Invalid emails caught</h3><p>Bad emails removed so campaigns stop bouncing.</p></div>
+    <div class="feat"><div class="ic">📄</div><h3>Plain-English report</h3><p>A clear summary of what changed and what to review.</p></div>
+    <div class="feat"><div class="ic">🔒</div><h3>Private & instant</h3><p>Processed in seconds, never stored.</p></div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <div class="eyebrow">Pricing</div>
+  <h2>Simple plans. Massive time saved.</h2>
+  <p class="sub">Stop paying someone to clean spreadsheets by hand.</p>
+  <div class="prices">
+    <div class="price"><h3>One-Time Cleanup</h3><div class="amt">$149</div>
+      <ul><li>Clean one file</li><li>Full fix + report</li><li>Delivered same day</li></ul>
+      <a class="btn ghost" href="#REPLACE_WITH_STRIPE_OR_GUMROAD_LINK">Get started</a></div>
+    <div class="price pop"><div class="badge">★ MOST POPULAR</div><h3>Monthly Auto-Clean</h3><div class="amt">$149<small>/mo</small></div>
+      <ul><li>Weekly automatic cleanup</li><li>Emailed file + report</li><li>Unlimited files</li><li>Cancel anytime</li></ul>
+      <a class="btn" href="#REPLACE_WITH_SUBSCRIPTION_LINK">Start now</a></div>
+    <div class="price"><h3>Setup + Custom</h3><div class="amt">$300<small> +$149/mo</small></div>
+      <ul><li>Custom rules</li><li>Connect your sources</li><li>Done-for-you setup</li></ul>
+      <a class="btn ghost" href="#REPLACE_WITH_CONTACT_LINK">Talk to us</a></div>
+  </div>
+  <p class="urg">🔥 First 5 clients this month get 30% off the first month.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Loved by users</div>
+  <h2>Don't take our word for it</h2>
+  <div class="sub">&nbsp;</div>
+  <div class="quotes">
+    <div class="quote"><div class="stars">★★★★★</div><p>"Saved my team 6 hours a week. Bounce rate dropped to almost zero."</p><div class="who"><div class="av">A</div><div><b>Aarti M.</b><span>Marketing Lead</span></div></div></div>
+    <div class="quote"><div class="stars">★★★★★</div><p>"I just forward the file and get it back perfect."</p><div class="who"><div class="av">R</div><div><b>Rohan S.</b><span>Real Estate Broker</span></div></div></div>
+    <div class="quote"><div class="stars">★★★★★</div><p>"The weekly auto-clean is magic. I don't think about messy data anymore."</p><div class="who"><div class="av">P</div><div><b>Priya K.</b><span>Shopify Owner</span></div></div></div>
+  </div>
+  <p class="editnote">(Example testimonials — replace with real client quotes.)</p>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:760px">
+  <div class="eyebrow">Questions</div>
+  <h2>Frequently asked</h2>
+  <div class="sub">&nbsp;</div>
+  <details open><summary>What file types do you support?</summary><p>CSV files today. Excel support coming soon.</p></details>
+  <details><summary>Is my data safe?</summary><p>Yes — files are processed instantly and not stored.</p></details>
+  <details><summary>What if some rows can't be fixed?</summary><p>We never guess. Uncertain rows are flagged in the report.</p></details>
+</div></section>
+
+<section><div class="wrap"><div class="final">
+  <h2>Stop wasting hours on messy data.</h2>
+  <p style="max-width:520px;margin:10px auto 24px;font-weight:600">Clean your first file free right now.</p>
+  <a class="btn" href="#try">⚡ Clean a file free</a>
+</div></div></section>
+
+<footer><div class="wrap">TidyRows — Clean spreadsheets in seconds. © 2026</div></footer>
+
+<script>
+const $ = id => document.getElementById(id);
+let timer = null;
+$("go").onclick = async () => {
+  const f = $("file").files[0];
+  if (!f) { setStatus("Please choose a CSV file first.", "err"); return; }
+  setStatus("Uploading…"); $("result").innerHTML=""; $("stats").style.display="none"; $("go").disabled=true;
+  try {
+    const fd = new FormData(); fd.append("file", f);
+    const res = await fetch("/clean", {method:"POST", body:fd});
+    if (!res.ok){ const e = await res.json(); throw new Error(e.detail || res.status); }
+    poll((await res.json()).job_id);
+  } catch(e){ setStatus("Error: "+e.message,"err"); $("go").disabled=false; }
+};
+function poll(jobId){
+  setStatus("✨ Cleaning your data…");
+  timer = setInterval(async () => {
+    const j = await (await fetch("/status/"+jobId)).json();
+    if (j.status==="done"){
+      clearInterval(timer); setStatus("Done! Your file is sparkling clean ✓","ok"); $("go").disabled=false;
+      $("result").innerHTML = `<a href="/download/${jobId}/cleaned">⬇ Download cleaned CSV</a><a href="/download/${jobId}/report">⬇ Download report</a>`;
+      $("stats").style.display="block";
+      const s=j.stats||{};
+      $("stats").textContent = `Rows in: ${s.input_rows}\nDuplicates removed: ${s.duplicates_removed}\nPhones fixed: ${s.phones_reformatted}\nDates fixed: ${s.dates_standardized}\nStates standardized: ${s.states_standardized}\nInvalid emails flagged: ${s.emails_invalid}`;
+    } else if (j.status==="error"){ clearInterval(timer); setStatus("Error: "+j.error,"err"); $("go").disabled=false; }
+  }, 700);
+}
+function setStatus(m,c){ const e=$("status"); e.textContent=m; e.className=c||""; }
+</script>
+</body>
+</html>
